@@ -5,3 +5,4 @@
 - Synthetic demonstration entry 0003: sample value 8361
 - Synthetic demonstration entry 0004: sample value 9108
 - Synthetic demonstration entry 0005: sample value 2046
+- Synthetic demonstration entry 0006: sample value 1684
