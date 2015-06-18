@@ -11,3 +11,4 @@
 - Synthetic demonstration entry 0009: sample value 2463
 - Synthetic demonstration entry 0010: sample value 9970
 - Synthetic demonstration entry 0011: sample value 6676
+- Synthetic demonstration entry 0012: sample value 759
