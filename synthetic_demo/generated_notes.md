@@ -19,3 +19,4 @@
 - Synthetic demonstration entry 0017: sample value 8546
 - Synthetic demonstration entry 0018: sample value 5473
 - Synthetic demonstration entry 0019: sample value 5318
+- Synthetic demonstration entry 0020: sample value 6538
