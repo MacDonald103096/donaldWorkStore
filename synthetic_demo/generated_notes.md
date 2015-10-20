@@ -27,3 +27,4 @@
 - Synthetic demonstration entry 0025: sample value 5011
 - Synthetic demonstration entry 0026: sample value 372
 - Synthetic demonstration entry 0027: sample value 5527
+- Synthetic demonstration entry 0028: sample value 6924
