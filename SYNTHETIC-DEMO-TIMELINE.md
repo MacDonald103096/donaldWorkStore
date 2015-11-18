@@ -4,3 +4,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 
 - 2015-02-12: **Set up a small Java and SQL application foundation** — Add basic Java modules and document the demo application structure.
 - 2015-06-24: **Add structured data validation examples** — Add input validation examples and cover common invalid-data cases.
+- 2015-11-18: **Improve service-layer organization** — Separate application logic from data access in the demo modules.
