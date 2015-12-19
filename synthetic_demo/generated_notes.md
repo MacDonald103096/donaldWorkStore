@@ -35,3 +35,4 @@
 - Synthetic demonstration entry 0033: sample value 941
 - Synthetic demonstration entry 0034: sample value 7971
 - Synthetic demonstration entry 0035: sample value 8689
+- Synthetic demonstration entry 0036: sample value 6329
