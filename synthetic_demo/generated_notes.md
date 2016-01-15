@@ -39,3 +39,4 @@
 - Synthetic demonstration entry 0037: sample value 4068
 - Synthetic demonstration entry 0038: sample value 9480
 - Synthetic demonstration entry 0039: sample value 3225
+- Synthetic demonstration entry 0040: sample value 7325
