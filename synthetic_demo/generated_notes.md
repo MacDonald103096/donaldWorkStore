@@ -49,3 +49,4 @@
 - Synthetic demonstration entry 0047: sample value 5425
 - Synthetic demonstration entry 0048: sample value 8709
 - Synthetic demonstration entry 0049: sample value 5240
+- Synthetic demonstration entry 0050: sample value 7631
