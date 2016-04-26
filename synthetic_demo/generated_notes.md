@@ -54,3 +54,4 @@
 - Synthetic demonstration entry 0052: sample value 5904
 - Synthetic demonstration entry 0053: sample value 8032
 - Synthetic demonstration entry 0054: sample value 4138
+- Synthetic demonstration entry 0055: sample value 9243
