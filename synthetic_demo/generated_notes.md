@@ -62,3 +62,4 @@
 - Synthetic demonstration entry 0060: sample value 9283
 - Synthetic demonstration entry 0061: sample value 4815
 - Synthetic demonstration entry 0062: sample value 9495
+- Synthetic demonstration entry 0063: sample value 6320
