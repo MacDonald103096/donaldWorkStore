@@ -76,3 +76,4 @@
 - Synthetic demonstration entry 0074: sample value 4072
 - Synthetic demonstration entry 0075: sample value 8800
 - Synthetic demonstration entry 0076: sample value 3914
+- Synthetic demonstration entry 0077: sample value 1741
