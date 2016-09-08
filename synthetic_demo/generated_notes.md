@@ -79,3 +79,4 @@
 - Synthetic demonstration entry 0077: sample value 1741
 - Synthetic demonstration entry 0078: sample value 5511
 - Synthetic demonstration entry 0079: sample value 1747
+- Synthetic demonstration entry 0080: sample value 184
