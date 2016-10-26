@@ -87,3 +87,4 @@
 - Synthetic demonstration entry 0085: sample value 1069
 - Synthetic demonstration entry 0086: sample value 9506
 - Synthetic demonstration entry 0087: sample value 8867
+- Synthetic demonstration entry 0088: sample value 2968
