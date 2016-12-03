@@ -94,3 +94,4 @@
 - Synthetic demonstration entry 0092: sample value 713
 - Synthetic demonstration entry 0093: sample value 4988
 - Synthetic demonstration entry 0094: sample value 9975
+- Synthetic demonstration entry 0095: sample value 5589
