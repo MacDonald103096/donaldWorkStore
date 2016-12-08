@@ -7,3 +7,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2015-11-18: **Improve service-layer organization** — Separate application logic from data access in the demo modules.
 - 2016-03-09: **Add reusable backend utilities** — Introduce shared helpers for parsing, validation, and error handling.
 - 2016-08-16: **Expand SQL data handling examples** — Document relational data operations and add query-focused examples.
+- 2016-12-07: **Add unit test coverage for core utilities** — Add focused tests for the foundational application utilities.
