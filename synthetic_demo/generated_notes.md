@@ -109,3 +109,4 @@
 - Synthetic demonstration entry 0107: sample value 6743
 - Synthetic demonstration entry 0108: sample value 8542
 - Synthetic demonstration entry 0109: sample value 1521
+- Synthetic demonstration entry 0110: sample value 1662
