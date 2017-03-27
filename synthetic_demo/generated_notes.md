@@ -115,3 +115,4 @@
 - Synthetic demonstration entry 0113: sample value 211
 - Synthetic demonstration entry 0114: sample value 6384
 - Synthetic demonstration entry 0115: sample value 7419
+- Synthetic demonstration entry 0116: sample value 5500
