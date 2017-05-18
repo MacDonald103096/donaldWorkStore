@@ -123,3 +123,4 @@
 - Synthetic demonstration entry 0121: sample value 7725
 - Synthetic demonstration entry 0122: sample value 2716
 - Synthetic demonstration entry 0123: sample value 8333
+- Synthetic demonstration entry 0124: sample value 2023
