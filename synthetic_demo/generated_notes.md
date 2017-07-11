@@ -130,3 +130,4 @@
 - Synthetic demonstration entry 0128: sample value 2609
 - Synthetic demonstration entry 0129: sample value 6221
 - Synthetic demonstration entry 0130: sample value 9098
+- Synthetic demonstration entry 0131: sample value 8906
