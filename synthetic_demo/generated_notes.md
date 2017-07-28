@@ -132,3 +132,4 @@
 - Synthetic demonstration entry 0130: sample value 9098
 - Synthetic demonstration entry 0131: sample value 8906
 - Synthetic demonstration entry 0132: sample value 4154
+- Synthetic demonstration entry 0133: sample value 1441
