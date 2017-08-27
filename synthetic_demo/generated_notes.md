@@ -139,3 +139,4 @@
 - Synthetic demonstration entry 0137: sample value 1111
 - Synthetic demonstration entry 0138: sample value 8381
 - Synthetic demonstration entry 0139: sample value 9483
+- Synthetic demonstration entry 0140: sample value 2555
