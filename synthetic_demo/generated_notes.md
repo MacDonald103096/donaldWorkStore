@@ -142,3 +142,4 @@
 - Synthetic demonstration entry 0140: sample value 2555
 - Synthetic demonstration entry 0141: sample value 5475
 - Synthetic demonstration entry 0142: sample value 7339
+- Synthetic demonstration entry 0143: sample value 3465
