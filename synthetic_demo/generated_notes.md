@@ -153,3 +153,4 @@
 - Synthetic demonstration entry 0151: sample value 5149
 - Synthetic demonstration entry 0152: sample value 6587
 - Synthetic demonstration entry 0153: sample value 149
+- Synthetic demonstration entry 0154: sample value 9575
