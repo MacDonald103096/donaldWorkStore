@@ -171,3 +171,4 @@
 - Synthetic demonstration entry 0169: sample value 2186
 - Synthetic demonstration entry 0170: sample value 156
 - Synthetic demonstration entry 0171: sample value 4988
+- Synthetic demonstration entry 0172: sample value 9020
