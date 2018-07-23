@@ -189,3 +189,4 @@
 - Synthetic demonstration entry 0187: sample value 3659
 - Synthetic demonstration entry 0188: sample value 2395
 - Synthetic demonstration entry 0189: sample value 4839
+- Synthetic demonstration entry 0190: sample value 9538
