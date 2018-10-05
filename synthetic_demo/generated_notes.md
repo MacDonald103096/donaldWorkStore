@@ -204,3 +204,4 @@
 - Synthetic demonstration entry 0202: sample value 5322
 - Synthetic demonstration entry 0203: sample value 6788
 - Synthetic demonstration entry 0204: sample value 5013
+- Synthetic demonstration entry 0205: sample value 3112
