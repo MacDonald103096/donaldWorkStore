@@ -207,3 +207,4 @@
 - Synthetic demonstration entry 0205: sample value 3112
 - Synthetic demonstration entry 0206: sample value 7858
 - Synthetic demonstration entry 0207: sample value 3792
+- Synthetic demonstration entry 0208: sample value 2465
