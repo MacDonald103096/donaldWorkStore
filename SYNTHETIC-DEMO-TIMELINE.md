@@ -13,3 +13,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2017-11-29: **Refactor repeated UI behavior** — Extract shared interface behavior into reusable components.
 - 2018-04-17: **Add React component examples** — Organize the frontend examples around focused React components.
 - 2018-09-05: **Improve component state handling** — Simplify state updates and make UI behavior easier to test.
+- 2018-12-11: **Document frontend conventions** — Add notes for component structure, naming, and maintainability.
