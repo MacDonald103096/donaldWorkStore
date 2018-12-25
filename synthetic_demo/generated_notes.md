@@ -218,3 +218,4 @@
 - Synthetic demonstration entry 0216: sample value 6179
 - Synthetic demonstration entry 0217: sample value 8875
 - Synthetic demonstration entry 0218: sample value 944
+- Synthetic demonstration entry 0219: sample value 6279
