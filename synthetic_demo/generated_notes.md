@@ -220,3 +220,4 @@
 - Synthetic demonstration entry 0218: sample value 944
 - Synthetic demonstration entry 0219: sample value 6279
 - Synthetic demonstration entry 0220: sample value 9978
+- Synthetic demonstration entry 0221: sample value 1292
