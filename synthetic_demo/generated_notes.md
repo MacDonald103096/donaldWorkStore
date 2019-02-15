@@ -226,3 +226,4 @@
 - Synthetic demonstration entry 0224: sample value 3522
 - Synthetic demonstration entry 0225: sample value 5067
 - Synthetic demonstration entry 0226: sample value 3570
+- Synthetic demonstration entry 0227: sample value 2022
