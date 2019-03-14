@@ -14,3 +14,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2018-04-17: **Add React component examples** — Organize the frontend examples around focused React components.
 - 2018-09-05: **Improve component state handling** — Simplify state updates and make UI behavior easier to test.
 - 2018-12-11: **Document frontend conventions** — Add notes for component structure, naming, and maintainability.
+- 2019-03-14: **Introduce TypeScript to selected frontend modules** — Add typed interfaces for key frontend data structures.
