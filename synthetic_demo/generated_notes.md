@@ -231,3 +231,4 @@
 - Synthetic demonstration entry 0229: sample value 3450
 - Synthetic demonstration entry 0230: sample value 4021
 - Synthetic demonstration entry 0231: sample value 5369
+- Synthetic demonstration entry 0232: sample value 6336
