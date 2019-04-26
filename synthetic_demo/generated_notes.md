@@ -238,3 +238,4 @@
 - Synthetic demonstration entry 0236: sample value 8247
 - Synthetic demonstration entry 0237: sample value 1715
 - Synthetic demonstration entry 0238: sample value 5346
+- Synthetic demonstration entry 0239: sample value 6173
