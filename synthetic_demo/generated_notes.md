@@ -248,3 +248,4 @@
 - Synthetic demonstration entry 0246: sample value 2597
 - Synthetic demonstration entry 0247: sample value 5504
 - Synthetic demonstration entry 0248: sample value 6323
+- Synthetic demonstration entry 0249: sample value 4126
