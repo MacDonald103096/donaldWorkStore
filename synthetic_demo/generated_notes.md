@@ -276,3 +276,4 @@
 - Synthetic demonstration entry 0274: sample value 3037
 - Synthetic demonstration entry 0275: sample value 1678
 - Synthetic demonstration entry 0276: sample value 2539
+- Synthetic demonstration entry 0277: sample value 3244
