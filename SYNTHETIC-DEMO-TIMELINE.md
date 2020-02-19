@@ -17,3 +17,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2019-03-14: **Introduce TypeScript to selected frontend modules** — Add typed interfaces for key frontend data structures.
 - 2019-06-27: **Add REST API request and response examples** — Document request validation and consistent response mapping.
 - 2019-10-08: **Connect application examples to PostgreSQL** — Add sample persistence patterns for structured application data.
+- 2020-02-19: **Improve API error handling** — Handle validation failures and service errors consistently.
