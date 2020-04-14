@@ -295,3 +295,4 @@
 - Synthetic demonstration entry 0293: sample value 8753
 - Synthetic demonstration entry 0294: sample value 3864
 - Synthetic demonstration entry 0295: sample value 9386
+- Synthetic demonstration entry 0296: sample value 4541
