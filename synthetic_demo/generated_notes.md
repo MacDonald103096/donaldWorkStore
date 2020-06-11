@@ -301,3 +301,4 @@
 - Synthetic demonstration entry 0299: sample value 639
 - Synthetic demonstration entry 0300: sample value 5252
 - Synthetic demonstration entry 0301: sample value 3494
+- Synthetic demonstration entry 0302: sample value 2462
