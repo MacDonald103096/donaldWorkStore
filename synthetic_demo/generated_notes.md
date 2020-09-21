@@ -309,3 +309,4 @@
 - Synthetic demonstration entry 0307: sample value 5535
 - Synthetic demonstration entry 0308: sample value 2392
 - Synthetic demonstration entry 0309: sample value 8304
+- Synthetic demonstration entry 0310: sample value 979
