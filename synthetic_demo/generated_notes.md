@@ -318,3 +318,4 @@
 - Synthetic demonstration entry 0316: sample value 8138
 - Synthetic demonstration entry 0317: sample value 5929
 - Synthetic demonstration entry 0318: sample value 6250
+- Synthetic demonstration entry 0319: sample value 3143
