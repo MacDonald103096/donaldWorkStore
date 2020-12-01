@@ -322,3 +322,4 @@
 - Synthetic demonstration entry 0320: sample value 6327
 - Synthetic demonstration entry 0321: sample value 4939
 - Synthetic demonstration entry 0322: sample value 1304
+- Synthetic demonstration entry 0323: sample value 4490
