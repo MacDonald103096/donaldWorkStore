@@ -329,3 +329,4 @@
 - Synthetic demonstration entry 0327: sample value 1599
 - Synthetic demonstration entry 0328: sample value 5150
 - Synthetic demonstration entry 0329: sample value 5996
+- Synthetic demonstration entry 0330: sample value 1774
