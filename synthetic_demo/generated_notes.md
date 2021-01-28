@@ -332,3 +332,4 @@
 - Synthetic demonstration entry 0330: sample value 1774
 - Synthetic demonstration entry 0331: sample value 1530
 - Synthetic demonstration entry 0332: sample value 7161
+- Synthetic demonstration entry 0333: sample value 9225
