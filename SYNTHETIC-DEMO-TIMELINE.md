@@ -22,3 +22,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2020-09-16: **Add continuous integration configuration examples** — Document automated checks and a basic build validation workflow.
 - 2020-12-03: **Refactor shared application modules** — Reduce duplicated logic and clarify module boundaries.
 - 2021-03-11: **Improve API contract documentation** — Add clearer examples for payloads, validation, and error responses.
+- 2021-06-22: **Add integration test scenarios** — Cover interactions between application services and persistence.
