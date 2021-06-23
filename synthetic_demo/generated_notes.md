@@ -360,3 +360,4 @@
 - Synthetic demonstration entry 0358: sample value 5091
 - Synthetic demonstration entry 0359: sample value 6583
 - Synthetic demonstration entry 0360: sample value 6324
+- Synthetic demonstration entry 0361: sample value 7312
