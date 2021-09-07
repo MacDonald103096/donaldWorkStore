@@ -369,3 +369,4 @@
 - Synthetic demonstration entry 0367: sample value 6624
 - Synthetic demonstration entry 0368: sample value 4875
 - Synthetic demonstration entry 0369: sample value 9535
+- Synthetic demonstration entry 0370: sample value 5439
