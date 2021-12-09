@@ -24,3 +24,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2021-03-11: **Improve API contract documentation** — Add clearer examples for payloads, validation, and error responses.
 - 2021-06-22: **Add integration test scenarios** — Cover interactions between application services and persistence.
 - 2021-10-14: **Standardize build and test steps** — Document repeatable local checks and CI validation steps.
+- 2021-12-09: **Prepare a full-stack workflow example** — Connect frontend, service, and data-layer examples in the demo.
