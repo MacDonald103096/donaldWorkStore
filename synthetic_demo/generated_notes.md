@@ -382,3 +382,4 @@
 - Synthetic demonstration entry 0380: sample value 2380
 - Synthetic demonstration entry 0381: sample value 4065
 - Synthetic demonstration entry 0382: sample value 2625
+- Synthetic demonstration entry 0383: sample value 6276
