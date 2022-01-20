@@ -390,3 +390,4 @@
 - Synthetic demonstration entry 0388: sample value 9007
 - Synthetic demonstration entry 0389: sample value 5990
 - Synthetic demonstration entry 0390: sample value 9829
+- Synthetic demonstration entry 0391: sample value 1891
