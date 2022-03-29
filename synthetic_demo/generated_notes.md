@@ -404,3 +404,4 @@
 - Synthetic demonstration entry 0402: sample value 6508
 - Synthetic demonstration entry 0403: sample value 9743
 - Synthetic demonstration entry 0404: sample value 2569
+- Synthetic demonstration entry 0405: sample value 502
