@@ -409,3 +409,4 @@
 - Synthetic demonstration entry 0407: sample value 6915
 - Synthetic demonstration entry 0408: sample value 2001
 - Synthetic demonstration entry 0409: sample value 5807
+- Synthetic demonstration entry 0410: sample value 5720
