@@ -418,3 +418,4 @@
 - Synthetic demonstration entry 0416: sample value 5019
 - Synthetic demonstration entry 0417: sample value 1985
 - Synthetic demonstration entry 0418: sample value 5720
+- Synthetic demonstration entry 0419: sample value 2792
