@@ -27,3 +27,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2021-12-09: **Prepare a full-stack workflow example** — Connect frontend, service, and data-layer examples in the demo.
 - 2022-02-17: **Add .NET service structure examples** — Introduce a clearly separated service layer in the demo backend.
 - 2022-05-25: **Add ASP.NET Core API examples** — Document endpoint organization and request model validation.
+- 2022-09-08: **Connect typed frontend workflows to API examples** — Align frontend request models with documented API contracts.
