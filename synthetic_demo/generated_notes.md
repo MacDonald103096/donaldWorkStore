@@ -427,3 +427,4 @@
 - Synthetic demonstration entry 0425: sample value 3122
 - Synthetic demonstration entry 0426: sample value 7180
 - Synthetic demonstration entry 0427: sample value 578
+- Synthetic demonstration entry 0428: sample value 3332
