@@ -441,3 +441,4 @@
 - Synthetic demonstration entry 0439: sample value 5234
 - Synthetic demonstration entry 0440: sample value 6467
 - Synthetic demonstration entry 0441: sample value 6531
+- Synthetic demonstration entry 0442: sample value 1971
