@@ -29,3 +29,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2022-05-25: **Add ASP.NET Core API examples** — Document endpoint organization and request model validation.
 - 2022-09-08: **Connect typed frontend workflows to API examples** — Align frontend request models with documented API contracts.
 - 2022-12-13: **Add automated backend test examples** — Introduce xUnit-style test organization for service behavior.
+- 2023-03-16: **Improve payment workflow domain modeling** — Clarify transaction states and validation rules in the demo domain.
