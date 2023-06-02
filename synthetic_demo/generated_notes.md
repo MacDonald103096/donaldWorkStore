@@ -465,3 +465,4 @@
 - Synthetic demonstration entry 0463: sample value 2336
 - Synthetic demonstration entry 0464: sample value 6390
 - Synthetic demonstration entry 0465: sample value 8381
+- Synthetic demonstration entry 0466: sample value 6803
