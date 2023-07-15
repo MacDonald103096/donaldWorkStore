@@ -468,3 +468,4 @@
 - Synthetic demonstration entry 0466: sample value 6803
 - Synthetic demonstration entry 0467: sample value 6909
 - Synthetic demonstration entry 0468: sample value 8106
+- Synthetic demonstration entry 0469: sample value 1454
