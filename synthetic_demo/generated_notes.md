@@ -478,3 +478,4 @@
 - Synthetic demonstration entry 0476: sample value 9106
 - Synthetic demonstration entry 0477: sample value 1954
 - Synthetic demonstration entry 0478: sample value 1971
+- Synthetic demonstration entry 0479: sample value 8998
