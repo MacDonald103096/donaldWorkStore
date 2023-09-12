@@ -31,3 +31,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2022-12-13: **Add automated backend test examples** — Introduce xUnit-style test organization for service behavior.
 - 2023-03-16: **Improve payment workflow domain modeling** — Clarify transaction states and validation rules in the demo domain.
 - 2023-06-21: **Add Redis caching patterns** — Document cache boundaries and safe handling of changing state.
+- 2023-09-12: **Expand PostgreSQL persistence examples** — Improve data access examples and transaction-oriented tests.
