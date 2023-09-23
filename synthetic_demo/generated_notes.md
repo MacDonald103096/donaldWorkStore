@@ -483,3 +483,4 @@
 - Synthetic demonstration entry 0481: sample value 7331
 - Synthetic demonstration entry 0482: sample value 3680
 - Synthetic demonstration entry 0483: sample value 1777
+- Synthetic demonstration entry 0484: sample value 4977
