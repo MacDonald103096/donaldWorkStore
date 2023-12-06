@@ -32,3 +32,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2023-03-16: **Improve payment workflow domain modeling** — Clarify transaction states and validation rules in the demo domain.
 - 2023-06-21: **Add Redis caching patterns** — Document cache boundaries and safe handling of changing state.
 - 2023-09-12: **Expand PostgreSQL persistence examples** — Improve data access examples and transaction-oriented tests.
+- 2023-12-06: **Add frontend payment-state tests** — Cover loading, validation, success, and failure UI states.
