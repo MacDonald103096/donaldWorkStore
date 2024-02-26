@@ -513,3 +513,4 @@
 - Synthetic demonstration entry 0511: sample value 4658
 - Synthetic demonstration entry 0512: sample value 7549
 - Synthetic demonstration entry 0513: sample value 5462
+- Synthetic demonstration entry 0514: sample value 140
