@@ -34,3 +34,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2023-09-12: **Expand PostgreSQL persistence examples** — Improve data access examples and transaction-oriented tests.
 - 2023-12-06: **Add frontend payment-state tests** — Cover loading, validation, success, and failure UI states.
 - 2024-02-20: **Refine service API contracts** — Make service inputs and outputs more consistent across modules.
+- 2024-05-15: **Add container build examples** — Document a repeatable Docker build for the sample application.
