@@ -538,3 +538,4 @@
 - Synthetic demonstration entry 0536: sample value 6593
 - Synthetic demonstration entry 0537: sample value 3936
 - Synthetic demonstration entry 0538: sample value 1594
+- Synthetic demonstration entry 0539: sample value 117
