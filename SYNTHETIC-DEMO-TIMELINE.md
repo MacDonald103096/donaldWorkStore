@@ -36,3 +36,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2024-02-20: **Refine service API contracts** — Make service inputs and outputs more consistent across modules.
 - 2024-05-15: **Add container build examples** — Document a repeatable Docker build for the sample application.
 - 2024-08-27: **Add Kubernetes deployment configuration examples** — Add illustrative manifests and notes for workload configuration.
+- 2024-11-19: **Document YAML pipeline stages** — Describe build, test, and release validation stages.
