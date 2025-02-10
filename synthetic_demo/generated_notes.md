@@ -569,3 +569,4 @@
 - Synthetic demonstration entry 0567: sample value 9166
 - Synthetic demonstration entry 0568: sample value 9930
 - Synthetic demonstration entry 0569: sample value 4768
+- Synthetic demonstration entry 0570: sample value 5042
