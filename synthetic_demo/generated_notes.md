@@ -582,3 +582,4 @@
 - Synthetic demonstration entry 0580: sample value 5285
 - Synthetic demonstration entry 0581: sample value 6437
 - Synthetic demonstration entry 0582: sample value 6995
+- Synthetic demonstration entry 0583: sample value 9051
