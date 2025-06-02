@@ -589,3 +589,4 @@
 - Synthetic demonstration entry 0587: sample value 4395
 - Synthetic demonstration entry 0588: sample value 752
 - Synthetic demonstration entry 0589: sample value 6620
+- Synthetic demonstration entry 0590: sample value 4793
