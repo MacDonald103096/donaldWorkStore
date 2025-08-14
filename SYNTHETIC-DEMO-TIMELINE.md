@@ -39,3 +39,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2024-11-19: **Document YAML pipeline stages** — Describe build, test, and release validation stages.
 - 2025-02-13: **Improve deployment health-check examples** — Document readiness checks and basic service health signals.
 - 2025-05-22: **Add AI-assisted tool workflow examples** — Introduce a small, clearly documented tool-calling demo.
+- 2025-08-14: **Document Model Context Protocol concepts** — Add a demo guide for connecting tools through a structured protocol.
