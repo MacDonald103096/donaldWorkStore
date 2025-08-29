@@ -597,3 +597,4 @@
 - Synthetic demonstration entry 0595: sample value 1469
 - Synthetic demonstration entry 0596: sample value 1394
 - Synthetic demonstration entry 0597: sample value 3429
+- Synthetic demonstration entry 0598: sample value 8888
