@@ -619,3 +619,4 @@
 - Synthetic demonstration entry 0617: sample value 4408
 - Synthetic demonstration entry 0618: sample value 1362
 - Synthetic demonstration entry 0619: sample value 7557
+- Synthetic demonstration entry 0620: sample value 6000
