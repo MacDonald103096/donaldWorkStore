@@ -41,3 +41,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2025-05-22: **Add AI-assisted tool workflow examples** — Introduce a small, clearly documented tool-calling demo.
 - 2025-08-14: **Document Model Context Protocol concepts** — Add a demo guide for connecting tools through a structured protocol.
 - 2025-11-20: **Add reusable task workflow definitions** — Organize repeatable development tasks into small reusable steps.
+- 2026-02-18: **Improve repository exploration workflow examples** — Add examples for navigating project structure and locating code.
