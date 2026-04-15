@@ -640,3 +640,4 @@
 - Synthetic demonstration entry 0638: sample value 8325
 - Synthetic demonstration entry 0639: sample value 3038
 - Synthetic demonstration entry 0640: sample value 8550
+- Synthetic demonstration entry 0641: sample value 6668
