@@ -43,3 +43,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2025-11-20: **Add reusable task workflow definitions** — Organize repeatable development tasks into small reusable steps.
 - 2026-02-18: **Improve repository exploration workflow examples** — Add examples for navigating project structure and locating code.
 - 2026-05-12: **Add human-review checkpoints to AI workflows** — Document validation and review steps for generated changes.
+- 2026-08-25: **Polish end-to-end demo documentation** — Clarify how the frontend, backend, tests, and deployment examples fit together.
