@@ -44,3 +44,4 @@ Every entry below is simulated demonstration data, not a record of historical wo
 - 2026-02-18: **Improve repository exploration workflow examples** — Add examples for navigating project structure and locating code.
 - 2026-05-12: **Add human-review checkpoints to AI workflows** — Document validation and review steps for generated changes.
 - 2026-08-25: **Polish end-to-end demo documentation** — Clarify how the frontend, backend, tests, and deployment examples fit together.
+- 2026-11-18: **Refresh the synthetic portfolio demonstration** — Review the demo notes and make the simulated nature explicit.
