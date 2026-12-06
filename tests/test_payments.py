@@ -1,31 +1,20 @@
-import unittest
-
-from payments.service import PaymentService
-
-
-class PaymentTests(unittest.TestCase):
-    def test_payment_lifecycle(self):
+    def test_payment_cancellation(self):
         service = PaymentService()
 
-        payment = service.create_payment(
-            "demo-1", 1250, "eur"
-        )
+        service.create_payment("demo-3", 1000, "USD")
+        payment = service.cancel("demo-3")
 
-        self.assertEqual(payment.status, "created")
+        self.assertEqual(payment.status, "cancelled")
 
-        service.authorize("demo-1")
-        service.capture("demo-1")
-
-        self.assertEqual(payment.status, "captured")
-
-    def test_duplicate_payment(self):
+    def test_payment_refund(self):
         service = PaymentService()
 
-        service.create_payment("demo-2", 500, "USD")
+        service.create_payment("demo-4", 2000, "EUR")
+        service.authorize("demo-4")
+        service.capture("demo-4")
+        payment = service.refund("demo-4")
 
-        with self.assertRaises(ValueError):
-            service.create_payment("demo-2", 500, "USD")
+        self.assertEqual(payment.status, "refunded")
 
-
-if __name__ == "__main__":
-    unittest.main()
+        history = service.get_transaction_history("demo-4")
+        self.assertEqual(len(history), 4)

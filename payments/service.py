@@ -1,3 +1,4 @@
+
 from payments.models import PaymentIntent
 
 
@@ -30,6 +31,20 @@ class PaymentService:
         payment = self._require_payment(payment_id)
         payment.capture()
         return payment
+
+    def cancel(self, payment_id):
+        payment = self._require_payment(payment_id)
+        payment.cancel()
+        return payment
+
+    def refund(self, payment_id):
+        payment = self._require_payment(payment_id)
+        payment.refund()
+        return payment
+
+    def get_transaction_history(self, payment_id):
+        payment = self._require_payment(payment_id)
+        return list(payment.history)
 
     def _require_payment(self, payment_id):
         payment = self.get_payment(payment_id)
