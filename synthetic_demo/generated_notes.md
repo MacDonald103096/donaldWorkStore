@@ -681,3 +681,4 @@
 - Synthetic demonstration entry 0679: sample value 2330
 - Synthetic demonstration entry 0680: sample value 1885
 - Synthetic demonstration entry 0681: sample value 1831
+- Synthetic demonstration entry 0682: sample value 7465
